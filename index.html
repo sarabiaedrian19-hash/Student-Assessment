@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+
+<style>
+button{
+    background-color: blue;
+}
+
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h3>Student Assessment</h3>
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="text" id="prof" placeholder="Enter Professor Name">
+    <input type="number" id="grade" placeholder="Enter Grade">
+
+    <button onclick="checkGrade()">Check</button>
+    <div class="output" id="result"></div>
+</div>
+
+<script>
+function checkGrade(){
+    let name = document.getElementById("name").value;
+    let prof = document.getElementById("prof").value;
+    let grade = document.getElementById("grade").value;
+
+    let Grade;
+
+    if(grade >= 80){
+        Grade = "Passed";
+    } else {
+        Grade = "Failed";
+    }
+    document.getElementById("result").innerHTML = "<b>Name:</b> " + name + "<br>" + "<b>Professor:</b> " + prof + "<br>" + "<b>Result:</b> " + Grade;
+}
+</script>
+</body>
+</html>
